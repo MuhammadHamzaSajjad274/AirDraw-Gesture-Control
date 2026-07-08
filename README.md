@@ -98,7 +98,7 @@ Webcam frame (BGR)
 ### Installation
 
 ```bash
-git clone https://github.com/Syed-Abdul-Rehman-Nasir/airwrite-gesture-slide.git
+git clone https://github.com/MuhammadHamzaSajjad274/airwrite-gesture-slide.git
 cd airwrite-gesture-slide
 pip install -r requirements.txt
 ```
